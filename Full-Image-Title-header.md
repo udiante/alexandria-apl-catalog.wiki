@@ -9,20 +9,20 @@ module.exports = {
     bodyTemplate7Data: {
         type: 'object',
         objectId: 'bt7Sample',
-        title: 'Today\'s Daily Photo of Cheese',
+        title: 'TITLE_TEXT', //Title of the APL
         backgroundImage: {
           contentDescription: null,
           smallSourceUrl: null,
           largeSourceUrl: null,
           sources: [
             {
-              url: 'https://d2o906d8ln7ui1.cloudfront.net/images/BT7_Background.png',
+              url: 'URL_SMALL_BACKGROUND',
               size: 'small',
               widthPixels: 0,
               heightPixels: 0
             },
             {
-              url: 'https://d2o906d8ln7ui1.cloudfront.net/images/BT7_Background.png',
+              url: 'URL_LARGE_BACKGROUND',
               size: 'large',
               widthPixels: 0,
               heightPixels: 0
@@ -35,20 +35,20 @@ module.exports = {
           largeSourceUrl: null,
           sources: [
             {
-              url: 'https://d2o906d8ln7ui1.cloudfront.net/images/MollyforBT7.png',
+              url: 'URL_SMALL_IMAGE', //ADD THE SMALL IMAGE FOR DOT SIZE
               size: 'small',
               widthPixels: 0,
               heightPixels: 0
             },
             {
-              url: 'https://d2o906d8ln7ui1.cloudfront.net/images/MollyforBT7.png',
+              url: 'URL_LARGE_IMAGE', //ADD THE STAMDAR IMAGE
               size: 'large',
               widthPixels: 0,
               heightPixels: 0
             }
           ]
         },
-        logoUrl: 'https://d2o906d8ln7ui1.cloudfront.net/images/cheeseskillicon.png',
+        logoUrl: 'URL_LOG_IMAGE',
         hintText: 'Try, "Alexa, search for blue cheese"'
       }
 }
