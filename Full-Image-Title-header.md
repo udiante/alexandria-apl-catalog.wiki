@@ -59,7 +59,7 @@ module.exports = {
 # Examples
 
 ## Small usage (Echo dot)
-https://user-images.githubusercontent.com/17494270/61151927-5dd2af80-a4e7-11e9-9555-66363d319f02.png
+![](https://user-images.githubusercontent.com/17494270/61151927-5dd2af80-a4e7-11e9-9555-66363d319f02.png)
 
 ## Standar usage
 ![](https://user-images.githubusercontent.com/17494270/61151925-5dd2af80-a4e7-11e9-87eb-6b8ce753cbd7.png)
