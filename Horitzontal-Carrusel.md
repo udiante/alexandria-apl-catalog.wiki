@@ -1,6 +1,6 @@
 # Horitzontal Carrusel
 
-APL to display an horitzontal list of items in a carrusel
+APL to display an horitzontal list of items in a carrusel. Available on version `1.3.0`
 
 # DataSource
 
