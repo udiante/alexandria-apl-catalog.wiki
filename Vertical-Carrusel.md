@@ -1,6 +1,6 @@
-# Horitzontal Carrusel
+# Vertical Carrusel
 
-APL to display an horitzontal list of items in a carrusel. Available on version `1.3.0`
+APL to display a vertical list of items in a carrusel. Available on version `1.3.0`
 
 # DataSource
 
@@ -21,7 +21,7 @@ const ItemModel = {
 }
 ```` 
 # Usage
-Use the function `getInternalDataSource` from the module `APL_horitzontal_carrusel` using the provided Model and ItemModel.
+Use the function `getInternalDataSource` from the module `APL_vertical_carrusel` using the provided Model and ItemModel.
 
 ```` javascript
 
